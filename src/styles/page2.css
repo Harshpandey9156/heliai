@@ -1,0 +1,120 @@
+.page2 {
+  width: 100%;
+  background: #ffffff;
+  padding-top: 160px;      /* MORE SPACE FROM NAVBAR */
+  padding-bottom: 160px;   /* PAGE FEELS TALL */
+  font-family: "Montserrat", sans-serif;
+}
+
+/* CENTER CONTAINER */
+.page2-container {
+  max-width: 1300px;       /* SLIGHTLY WIDER */
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* TOP TEXT */
+.page2-header {
+  text-align: center;
+  margin-bottom: 130px;    /* MORE GAP BEFORE CARDS */
+}
+
+.page2-header h3 {
+  font-size: 28px;         /* 🔥 BIGGER TEXT */
+  font-weight: 500;
+  line-height: 1.75;
+  color: #0f172a;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* GRID */
+.industry-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px;               /* MORE SPACE BETWEEN CARDS */
+}
+
+/* CARD */
+.industry-card {
+  background: #ffffff;
+  padding: 44px 38px;      /* BIGGER CARD */
+  border-radius: 16px;
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.08);
+}
+.h2{
+  font-size: 22px;         /* BIGGER TITLE */
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 18px;
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  font-size: 22px;
+  color: #fff;
+}
+
+/* Icon colors */
+.icon.pink {
+  background: #f72585;
+}
+
+.icon.green {
+  background: #2ecc71;
+}
+
+.icon.yellow {
+  background: #f4c430;
+}
+
+.industry-card h3 {
+  font-size: 22px;         /* BIGGER TITLE */
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 18px;
+}
+
+.industry-card p {
+  font-size: 16px;         /* MORE READABLE */
+  color: #64748b;
+  line-height: 1.8;
+}
+
+/* EMPTY CTA (KEPT FOR HEIGHT BALANCE) */
+.page2-cta {
+  margin-top: 120px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .industry-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .page2-header h3 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .industry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page2-header h3 {
+    font-size: 20px;
+  }
+
+  .page2 {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}

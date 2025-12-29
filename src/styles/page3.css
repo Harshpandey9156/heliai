@@ -1,0 +1,45 @@
+.page3 {
+  height: 220vh; /* scroll space */
+  background: #fff;
+}
+
+.page3-sticky {
+  position: sticky;
+  top: 120px;
+  height: 80vh;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr; /* 👈 3 SEPARATE ROWS */
+  place-items: center;
+  gap: 80px;
+}
+
+/* CIRCLE STYLE */
+.circle {
+  width: 320px;
+  height: 320px;
+  background: #0b3aa4;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.12s linear;
+}
+
+.icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.circle h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.circle span,
+.circle p {
+  font-size: 14px;
+  opacity: 0.9;
+}
