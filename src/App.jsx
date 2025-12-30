@@ -14,7 +14,7 @@ function App() {
       <Hero />
        
       <Page2 />
-      <Page3 />
+      {/* <Page3 /> */}
       <PageFeatures />
       <BlogPage />
       <Footer />

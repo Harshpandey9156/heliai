@@ -14,11 +14,10 @@ const Page2 = () => {
           </h2>
         </div>
 
-        {/* GRID */}
+        {/*  grid */}
         <div className="grid grid-cols-3 gap-[44px]">
 
-          {/* CARD 1 */}
-          <div className="bg-white p-[44px] rounded-[16px] shadow-[0_25px_55px_rgba(0,0,0,0.08)]">
+           <div className="bg-white p-[44px] rounded-[16px] shadow-[0_25px_55px_rgba(0,0,0,0.08)]">
             <div className="w-[56px] h-[56px] rounded-full flex items-center justify-center mb-[22px] text-white text-[22px] bg-[#f72585]">
               <FaLock />
             </div>
@@ -33,7 +32,7 @@ const Page2 = () => {
             </p>
           </div>
 
-          {/* CARD 2 */}
+          {/* card 2 */}
           <div className="bg-white p-[44px] rounded-[16px] shadow-[0_25px_55px_rgba(0,0,0,0.08)]">
             <div className="w-[56px] h-[56px] rounded-full flex items-center justify-center mb-[22px] text-white text-[22px] bg-[#2ecc71]">
               <FaChartBar />
@@ -49,7 +48,7 @@ const Page2 = () => {
             </p>
           </div>
 
-          {/* CARD 3 */}
+          {/* card 3 */}
           <div className="bg-white p-[44px] rounded-[16px] shadow-[0_25px_55px_rgba(0,0,0,0.08)]">
             <div className="w-[56px] h-[56px] rounded-full flex items-center justify-center mb-[22px] text-white text-[22px] bg-[#f4c430]">
               <FaPaperPlane />

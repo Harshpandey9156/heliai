@@ -12,8 +12,8 @@ const Hero = () => {
         <source src="/hero.mp4" type="video/mp4" />
       </video>
 
-      {/* Gradient overlay */}
-      <div className="absolute inset-0 z-[1] bg-gradient-to-r from-black/75 via-black/55 via-black/25 to-black/10" />
+ 
+       <div className="absolute inset-0 z-[1] bg-gradient-to-r from-black/75 via-black/55 via-black/25 to-black/10" />
 
       {/* Content */}
       <div className="relative z-[2] max-w-[760px] text-white pl-[120px] top-1/2 -translate-y-1/2">

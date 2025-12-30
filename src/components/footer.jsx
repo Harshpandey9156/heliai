@@ -5,8 +5,7 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-container">
 
-        {/* COLUMN 1 */}
-        <div className="footer-col brand">
+         <div className="footer-col brand">
           <h2>HELI-AI</h2>
           <p className="brand-sub">Spatial Data Engineering</p>
           <p className="brand-desc">
@@ -15,8 +14,7 @@ const Footer = () => {
           </p>
         </div>
 
-        {/* COLUMN 2 */}
-        <div className="footer-col">
+         <div className="footer-col">
           <h3>Industries</h3>
           <ul>
             <li>Retail</li>
@@ -25,8 +23,8 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* COLUMN 3 */}
-        <div className="footer-col">
+ 
+         <div className="footer-col">
           <h3>Resources</h3>
           <ul>
             <li>Blogs</li>
@@ -34,8 +32,7 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* COLUMN 4 */}
-        <div className="footer-col">
+          <div className="footer-col">
           <h3>Contact Us</h3>
           <p>
             24 Square, South city-1, Sector-4,<br />
@@ -46,8 +43,8 @@ const Footer = () => {
 
       </div>
 
-      {/* BOTTOM BAR */}
-      <div className="footer-bottom">
+ 
+       <div className="footer-bottom">
         <p>© 2023 Heliware All Rights Reserved.</p>
 
         <div className="social-icons">

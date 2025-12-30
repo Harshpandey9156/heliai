@@ -29,7 +29,7 @@ const blogs = [
 export default function BlogPage() {
   return (
     <section className="w-full bg-white py-20">
-      {/* ---------- BLOGS SECTION ---------- */}
+      {/* ---------- blog section ---------- */}
       <div className="max-w-7xl mx-auto px-6">
         <h2 className="text-4xl font-bold text-center mb-14">
           Inspiring change, one blog at a time
@@ -58,8 +58,7 @@ export default function BlogPage() {
         </div>
       </div>
 
-      {/* ---------- CTA SECTION ---------- */}
-      <div className="max-w-6xl mx-auto px-6 mt-28">
+       <div className="max-w-6xl mx-auto px-6 mt-28">
         <div className="relative bg-blue-700 rounded-[40px] px-10 py-20 overflow-hidden text-center text-white">
           {/* Yellow shape */}
           <div className="absolute -bottom-20 -left-20 w-52 h-52 bg-yellow-400 rounded-full" />
